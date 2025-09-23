@@ -72,7 +72,7 @@ Best of luck!
 
 ## Developer notes
 
-- I was not able to run the server and teh client with the same yarn command so I change it a bit to have it working, for comfort while working
+- I was not able to run the server and the client with the same yarn command, so I change it a bit to have it working, for comfort
 - The design was a huge resolution for a mobile layout - width about 900px. My build has the same proportion as I used PerfectPixel Chrome extension
 - The global colors defined in CSS were not precise with the design so it was confusing to use them until I inspected the colors from the design and replaced them in CSS 
 - I am using a mixin to convert px in rem only for font-size as from my experience margins and paddings can safely stay as pixels for Accesibility
