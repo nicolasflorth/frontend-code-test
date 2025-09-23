@@ -1,11 +1,12 @@
 /* Octopus Energy brand colours used in the design */
 :root {
-  --hemocyanin: #180048;
+  --hemocyanin: #170048;
   --ice: #f0ffff;
   --plum: #600e6b;
   --purpleHaze: #a49fc8;
-  --siphon: #100030;
+  --siphon: #10002f;
   --sohoLights: #f050f8;
+  --sohoLightsHover: #f97eff;
 }
 
 html,
