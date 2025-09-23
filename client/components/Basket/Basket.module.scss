@@ -1,0 +1,21 @@
+@use "mixins" as *;
+
+.basket {
+    position: relative;
+    margin-top: 6px;
+}
+
+.basket:hover {
+    cursor: pointer;
+}
+
+.basketCount {
+    background: var(--sohoLights);
+    color: var(--ice);
+    border-radius: 3px;
+    padding: 3px 5px;
+    @include font-size(12);
+    position: absolute;
+    top: 20px;
+    right: 0px;
+}
