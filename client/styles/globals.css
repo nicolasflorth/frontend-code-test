@@ -1,31 +1,35 @@
 /* Octopus Energy brand colours used in the design */
 :root {
-  --hemocyanin: #170048;
-  --ice: #f0ffff;
-  --plum: #600e6b;
-  --purpleHaze: #a49fc8;
-  --siphon: #10002f;
-  --sohoLights: #f050f8;
-  --sohoLightsHover: #f97eff;
+	--hemocyanin: #170048;
+	--ice: #f0ffff;
+	--plum: #600e6b;
+	--purpleHaze: #a49fc8;
+	--siphon: #10002f;
+	--sohoLights: #f050f8;
+	--sohoLightsHover: #f97eff;
 }
 
 html,
 body {
-  padding: 0;
-  margin: 0;
-  font-family: Gotham, helvetica, arial, sans-serif;
-  color: var(--ice);
+	padding: 0;
+	margin: 0;
+	font-family: Gotham, helvetica, arial, sans-serif;
+	color: var(--ice);
 }
 
 body {
-  background: var(--siphon);
+	background: var(--siphon);
 }
 
 .home {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  height: 100vh;
-  margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	height: 100vh;
+	margin: 0 auto;
+}
+
+* {
+	box-sizing: border-box;
 }

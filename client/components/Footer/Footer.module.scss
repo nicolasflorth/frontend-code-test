@@ -1,0 +1,11 @@
+@use "mixins" as *;
+
+.footer {
+    background: var(--hemocyanin);
+    max-width: 330px;
+    color: var(--purpleHaze);
+    @include font-size(9);
+    line-height: 1.5;
+    margin-top: 15px;
+    padding: 15px;
+}

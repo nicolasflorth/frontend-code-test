@@ -2,7 +2,7 @@
     @return ($px / $base) * 1rem;
 }
 
-// Example mixin for font sizing
+// Mixin for font sizing
 @mixin font-size($px) {
     font-size: rem($px);
     line-height: rem($px * 1.5);

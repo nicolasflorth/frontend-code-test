@@ -53,3 +53,35 @@ test("should be able to add items to the basket", async () => {
   const basketItems = getByTitle("Basket items");
   expect(basketItems).toHaveTextContent("4");
 });
+
+test("quantity should not be less than 1", () => {
+  const { getByTitle } = render(<Product product={mockProduct} />);
+  const decrease = getByTitle("Decrease quantity");
+  const current = getByTitle("Current quantity");
+
+  fireEvent.click(decrease);
+  expect(current).toHaveTextContent("1");
+});
+
+test("basket should not change until 'Add to cart' is clicked", () => {
+  const { getByText, getByTitle, queryByTitle } = render(<Product product={mockProduct} />);
+  const increase = getByTitle("Increase quantity");
+
+  fireEvent.click(increase);
+  fireEvent.click(increase);
+
+  // before clicking Add to cart, basket shouldn't exist
+  expect(queryByTitle("Basket items")).toBeNull();
+
+  fireEvent.click(getByText("Add to cart"));
+  const basket = getByTitle("Basket items");
+  expect(basket).toHaveTextContent("3");
+});
+
+test("renders product details", () => {
+  const { getByText } = render(<Product product={mockProduct} />);
+
+  expect(getByText("Energy saving light bulb")).toBeInTheDocument();
+  expect(getByText("£12.99")).toBeInTheDocument();
+  expect(getByText(/Available in 7 watts/)).toBeInTheDocument();
+});
